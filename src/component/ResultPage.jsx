@@ -24,7 +24,7 @@
     
     const handleSearch = () => {
         const s = students.find(u => u.sid == sid)
-        setStd(s)
+        if(s) setStd(s)
     }
 
     const selSem = std.exam?.filter((e) => e.Semester == sem)
